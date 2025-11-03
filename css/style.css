@@ -1,0 +1,265 @@
+* {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.header {
+  margin-top: 20px;
+}
+.header nav {
+  display: flex;
+}
+.header nav .nav-left {
+  margin-left: 15px;
+}
+.header nav .nav-left ul {
+  display: flex;
+  gap: 20px;
+}
+.header nav .nav-left ul li {
+  list-style: none;
+}
+.header nav .nav-left ul li a {
+  text-decoration: none;
+  color: #5D6166;
+}
+.header nav .nav-right {
+  display: flex;
+  gap: 20px;
+  position: absolute;
+  right: 25px;
+}
+.header nav .nav-right ul {
+  display: flex;
+  gap: 20px;
+}
+.header nav .nav-right ul li {
+  list-style: none;
+}
+.header nav .nav-right ul li a {
+  text-decoration: none;
+  color: #5D6166;
+}
+.header nav .nav-right .grid-icon {
+  width: 15px;
+  height: 15px;
+}
+.header nav .nav-right .grid-icon img {
+  width: 100%;
+  height: 100%;
+}
+.header nav .nav-right .signin-btn {
+  margin-top: -5px;
+  padding: 5px 10px;
+  background: #3373db;
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+}
+
+.hero {
+  color: #5D6166;
+}
+.hero .hero-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.hero .hero-container .google-logo img {
+  width: 100%;
+  height: 100%;
+}
+.hero .hero-container .search-bar {
+  position: relative;
+  margin-top: -50px;
+}
+.hero .hero-container .search-bar input {
+  width: 700px;
+  height: 45px;
+  border: 0.5px solid rgb(198, 193, 193);
+  border-radius: 50px;
+  outline: none;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+.hero .hero-container .search-bar input:hover {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+.hero .hero-container .search-bar input:focus {
+  text-align: left;
+  padding-left: 40px;
+}
+.hero .hero-container .search-bar .search-btn {
+  position: absolute;
+  left: 15px;
+  top: 15px;
+  background-color: #fff;
+  border: none;
+  cursor: pointer;
+}
+.hero .hero-container .search-bar .search-btn i {
+  color: #c0bcbc;
+}
+.hero .hero-container .search-bar .mic-btn {
+  background-color: #fff;
+  border: none;
+  cursor: pointer;
+  position: absolute;
+  right: 80px;
+  top: 15px;
+}
+.hero .hero-container .search-bar .mic-btn i {
+  transform: scale(1.3);
+  color: #5D6166;
+  padding-right: 5px;
+}
+.hero .hero-container .search-bar .img-btn {
+  background-color: #fff;
+  border: none;
+  cursor: pointer;
+  position: absolute;
+  right: 50px;
+  top: 15px;
+}
+.hero .hero-container .search-bar .img-btn i {
+  transform: scale(1.3);
+  color: #5D6166;
+}
+.hero .hero-container .button-container {
+  display: flex;
+  gap: 50px;
+  margin-top: 30px;
+}
+.hero .hero-container .button-container .google-search, .hero .hero-container .button-container .feeling-lucky {
+  background: white;
+  border: none;
+  cursor: pointer;
+  padding: 10px 15px;
+  color: #5D6166;
+}
+.hero .hero-container .button-container .google-search:hover, .hero .hero-container .button-container .feeling-lucky:hover {
+  border: 0.5px solid rgb(198, 193, 193);
+  border-radius: 10px;
+}
+
+.footer {
+  position: absolute;
+  bottom: 5px;
+  width: 100%;
+  height: 40px;
+  background: #F2F2F2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #5D6166;
+  padding: 0 15px;
+}
+.footer ul {
+  display: flex;
+  gap: 20px;
+}
+.footer ul li {
+  list-style: none;
+}
+.footer ul li a {
+  text-decoration: none;
+  color: #5D6166;
+}
+.footer .footer-right ul {
+  display: flex;
+  gap: 20px;
+}
+.footer .footer-right ul li {
+  list-style: none;
+}
+.footer .footer-right ul li a {
+  text-decoration: none;
+  color: #5D6166;
+}
+
+@media (max-width: 1080px) {
+  .header {
+    margin-top: 50px;
+  }
+  .header nav {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .header nav .nav-left {
+    margin-left: 0;
+  }
+  .header nav .nav-left ul {
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+  .header nav .nav-right {
+    position: static;
+    margin-top: 10px;
+  }
+  .header nav .nav-right ul {
+    gap: 15px;
+  }
+  .header nav .nav-right .signin-btn {
+    padding: 5px 8px;
+    font-size: 14px;
+  }
+  .hero .hero-container .google-logo {
+    margin-top: 150px;
+  }
+  .hero .hero-container .google-logo img {
+    transform: scale(0.5);
+  }
+  .hero .hero-container .search-bar {
+    width: 300px;
+  }
+  .hero .hero-container .search-bar input {
+    width: 100%;
+    font-size: 14px;
+  }
+  .hero .hero-container .search-bar .search-btn,
+  .hero .hero-container .search-bar .mic-btn,
+  .hero .hero-container .search-bar .img-btn {
+    top: 50%;
+    transform: translateY(-50%);
+  }
+  .hero .hero-container .search-bar .mic-btn {
+    right: 60px;
+  }
+  .hero .hero-container .search-bar .img-btn {
+    right: 30px;
+  }
+  .hero .hero-container .button-container {
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+  }
+  .hero .hero-container .button-container .google-search,
+  .hero .hero-container .button-container .feeling-lucky {
+    font-size: 14px;
+    padding: 8px 12px;
+  }
+  .footer {
+    position: fixed;
+    bottom: 180px;
+    width: 100%;
+    flex-direction: column;
+    gap: 10px;
+    height: auto;
+    padding: 10px 0;
+  }
+  .footer ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+  .footer .footer-right ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+}
+
+/*# sourceMappingURL=style.css.map */
